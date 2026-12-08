@@ -26,8 +26,14 @@ furniture_ui/
 ## 🚀 Getting Started
 ```bash
 git clone https://github.com/RaviYadavO4/furniture_ui.git
+```
+```bash
 cd furniture_ui
+```
+```bash
 flutter pub get
+```
+```bash
 flutter run
 ```
 
